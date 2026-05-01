@@ -12,7 +12,7 @@ A simple, low-maintenance personal website built with pure HTML and CSS. No fram
 stacykonkiel-website/
 ├── index.html          # Main page with bio and portfolio
 ├── css/
-│   └── style.css       # All styles (modern card-based design)
+│   └── style.css       # All styles (minimal academic design)
 ├── images/
 │   └── avatar.jpg      # Profile photo
 ├── netlify.toml        # Netlify deployment configuration
@@ -21,13 +21,13 @@ stacykonkiel-website/
 
 ## 🎨 Design
 
-Modern card-based design featuring:
-- Gradient hero section with profile photo
-- Clean, responsive layout
-- Card-based portfolio grid
-- Mobile-friendly design
-- Smooth hover effects and transitions
-- Professional color scheme (blue accent)
+Minimal academic design featuring:
+- Clean, text-focused layout
+- Serif typography (Georgia) for scholarly aesthetic
+- Centered single-column layout (max-width 800px)
+- Traditional academic styling with subtle borders
+- Project status badges (Active/Archived)
+- Professional and timeless appearance
 
 ## 🚀 Deployment
 
